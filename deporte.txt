@@ -1,0 +1,11 @@
+<DOCTYPE!>
+<HTML>
+<HEAD>
+	<title>
+		Deporte Favorita
+	</title>
+</HEAD>
+<BODY>
+	<p> Mi deporte favorito: badminton /p>
+</BODY>
+</HTML>

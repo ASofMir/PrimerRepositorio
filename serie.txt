@@ -1,0 +1,11 @@
+<DOCTYPE!>
+<HTML>
+<HEAD>
+	<title>
+		Serie Favorita
+	</title>
+</HEAD>
+<BODY>
+	<p> Mi serie favorita: el afecto del rey /p>
+</BODY>
+</HTML>
